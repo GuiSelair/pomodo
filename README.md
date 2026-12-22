@@ -1,24 +1,15 @@
-# **Pomodo - Seu app para focar**
+# Pomodo
 
-![Pomodo Cover](.github/pomodo-cover.png)
+![Capa do Pomodo](.github/cover.png)
 
-## Introdução 📝
+O Pomodo é um aplicativo para manter o foco durante o trabalho ou os estudos. Ele combina a técnica Pomodoro com música Lo-Fi, criando um ambiente simples para concentrar sem ficar de olho no relógio.
 
-O **Pomodo** é um aplicativo pessoal que desenvolvi para melhorar meu foco durante o dia de desenvolvimento. Ele combina a técnica Pomodoro 🍅 com música Lo-Fi 🎵, criando um ambiente perfeito para produtividade. Sempre que o timer Pomodoro estiver ativo, uma trilha Lo-Fi será reproduzida automaticamente, ajudando a manter a concentração sem a preocupação de ficar de olho no relógio ⏰.
+Enquanto o timer está ativo, uma trilha Lo-Fi toca automaticamente. A pessoa acompanha os ciclos de foco e pausa, ajusta o player e organiza as tarefas no mesmo lugar.
 
-Apesar de estar em fase MVP, o *Pomodo* já oferece funcionalidades essenciais para quem deseja focar nas tarefas. Novas features estão sendo desenvolvidas para melhorar ainda mais a experiência de uso.
+## Tecnologias
 
-## Roadmap 🗺️
-
-- [x] Timer Pomodoro integrado com player de música
-- [x] Controles de volume, mute e play/pause no player
-- [x] Personalização de playlists Lo-Fi
-- [x] Incorporação de anúncios (ADS)
-
-## Status do Projeto 🔨
-
-| **CONCLUÍDO**
-
-## Autor 🧑‍🚀
-
-Desenvolvido por **Guilherme Selair** – [@GuiSelair](https://github.com/GuiSelair)
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Redux
